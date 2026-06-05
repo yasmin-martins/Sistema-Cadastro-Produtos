@@ -4,7 +4,7 @@ Aplicação web desenvolvida com **React + Vite**, que permite o gerenciamento d
 
 ---
 
-## 🚀 Sobre o projeto
+## Sobre o projeto
 
 O **Sisifo** é um sistema simples e funcional de cadastro de produtos, onde o usuário pode adicionar, visualizar, editar e excluir itens de forma dinâmica.
 
@@ -12,7 +12,7 @@ A interface apresenta uma tabela organizada com os dados dos produtos e ações 
 
 ---
 
-## 🖥️ Interface do sistema
+## Interface do sistema
 
 * Formulário no topo para cadastro:
 
@@ -29,7 +29,7 @@ A interface apresenta uma tabela organizada com os dados dos produtos e ações 
 
 ---
 
-## 📌 Funcionalidades
+## Funcionalidades
 
 * ✅ Cadastro de novos produtos
 * 📋 Listagem em tabela
@@ -40,7 +40,7 @@ A interface apresenta uma tabela organizada com os dados dos produtos e ações 
 
 ---
 
-## 🛠️ Tecnologias utilizadas
+## Tecnologias utilizadas
 
 * ⚛️ React
 * ⚡ Vite
@@ -50,7 +50,7 @@ A interface apresenta uma tabela organizada com os dados dos produtos e ações 
 
 ---
 
-## ⚙️ Como executar o projeto
+##  Como executar o projeto
 
 1. Clone o repositório:
 
@@ -78,7 +78,7 @@ npm run dev
 
 ---
 
-## 💡 Como funciona
+## Como funciona
 
 O sistema funciona com base no gerenciamento de estado do React:
 
@@ -90,7 +90,7 @@ O sistema funciona com base no gerenciamento de estado do React:
 
 ---
 
-## 🔮 Melhorias futuras
+##  Melhorias futuras
 
 * 💾 Persistência com LocalStorage ou banco de dados
 * 🔍 Filtro e busca de produtos
